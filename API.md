@@ -73,3 +73,50 @@ GET <BaseUrl>/shop/1
   "meta":
   { "status": 200 } }
 ```
+
+# レビュー (/review)
+## 検索 (/review/search)
+### request
+```
+GET <BaseUrl>/review/search?lat_min=35.69735&lat_max=35.697379&long_min=139.7100&long_max=139.750139 HTTP/1.1
+```
+### response
+```json
+{ "review":
+  [ { "review_id": 1,
+      "shop_id": 1,
+      "user_id": 1,
+      "rating": 4,
+      "review_text": "これはレビューです。これはレビューです。これはレビューです。これはレビューです。これはレビューです。",
+      "sweet_type": 1,
+      "latitude": 35.697365,
+      "longitude": 139.750128 } ],
+  "meta":
+  { "status": 200 } }
+```
+## 作成 (/review/create)
+### request
+```
+POST <BaseUrl>/review/create HTTP/1.1
+Content-Type: application/json
+Authorization: bearer TOKEN-STRING
+
+{ "shop_id": 1,
+  "rating": 1,
+  "review_text": "hoge",
+  "sweet_type": 1}
+```
+### response
+```json
+{ "review":
+  { "review_id": 2,
+    "shop_id": 1,
+    "user_id": 1,
+    "rating": 1,
+    "review_text": "hoge",
+    "sweet_type": 1,
+    "latitude": 35.697372,
+    "longitude": 139.750131 },
+  "meta":
+  { "status": 200 } }
+```
