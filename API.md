@@ -31,7 +31,7 @@ Content-Type: application/json
 ```
 
 # 店舗関連 (/shop)
-## 検索 (/search)
+## 検索 (/shop/search)
 ### request
 ```
 GET <BaseUrl>/shop/search?lat_min=35.697372&lat_max=35.697379&long_min=139.7100&long_max=139.750139
@@ -48,7 +48,7 @@ GET <BaseUrl>/shop/search?lat_min=35.697372&lat_max=35.697379&long_min=139.7100&
   "meta":
   { "status": 200 } }
 ```
-## IDを使用して店の情報取得 (/:id)
+## IDを使用して店の情報取得 (/shop/:id)
 ### request
 ```
 GET <BaseUrl>/shop/1
@@ -61,7 +61,15 @@ GET <BaseUrl>/shop/1
     "address": "\u6771\u4eac\u90fd\u767e\u4ee3\u7530\u533a\u767e\u4ee3\u75301-1-1",
     "latitude": 35.697372,
     "longitude": 139.750131,
-    "review": null },
+    "review":
+    { "review_id": 1,
+      "shop_id": 1,
+      "user_id": 1,
+      "rating": 4,
+      "review_text": "これはレビューです。これはレビューです。これはレビューです。これはレビューです。これはレビューです。",
+      "sweet_type": 1,
+      "latitude": 35.697365,
+      "longitude": 139.750128 } },
   "meta":
   { "status": 200 } }
 ```
