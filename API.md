@@ -1,3 +1,31 @@
+
+Table of Contents
+=================
+
+   * [Table of Contents](#table-of-contents)
+   * [認証系](#認証系)
+      * [ログイン (/login)](#ログイン-login)
+         * [request](#request)
+         * [response](#response)
+      * [登録 (/register)](#登録-register)
+         * [request](#request-1)
+         * [response](#response-1)
+   * [店舗関連 (/shop)](#店舗関連-shop)
+      * [検索 (/shop/search)](#検索-shopsearch)
+         * [request](#request-2)
+         * [response](#response-2)
+      * [IDを使用して店の情報取得 (/shop/:id)](#idを使用して店の情報取得-shopid)
+         * [request](#request-3)
+         * [response](#response-3)
+   * [レビュー (/review)](#レビュー-review)
+      * [検索 (/review/search)](#検索-reviewsearch)
+         * [request](#request-4)
+         * [response](#response-4)
+      * [作成 (/review/create)](#作成-reviewcreate)
+         * [request](#request-5)
+         * [response](#response-5)
+
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
 # 認証系
 ## ログイン (/login)
 ### request
