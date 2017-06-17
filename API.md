@@ -18,6 +18,7 @@ POST <BaseUrl>/login HTTP/1.1
 ### request
 ```
 POST <BaseUrl>/register HTTP/1.1
+Content-Type: application/json
 
 { "email": "hoge@example.com",
   "password": "password"}
@@ -27,4 +28,40 @@ POST <BaseUrl>/register HTTP/1.1
 { "authentication":
   { "user_id": 1,
      "token": "SHA25619c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b" } }
+```
+
+# 店舗関連 (/shop)
+## 検索 (/search)
+### request
+```
+GET <BaseUrl>/shop/search?lat_min=35.697372&lat_max=35.697379&long_min=139.7100&long_max=139.750139
+```
+### response
+```json
+{ "shop":
+  [ { "shop_id": 1,
+      "name": "\u304a\u3044\u3057\u3044\u30b1\u30fc\u30ad \u30c7\u30fb\u30ea\u30fb\u30b7\u30e3\u30b9",
+      "address": "\u6771\u4eac\u90fd\u767e\u4ee3\u7530\u533a\u767e\u4ee3\u75301-1-1",
+      "latitude": 35.697372,
+      "longitude": 139.750131,
+      "review": null } ],
+  "meta":
+  { "status": 200 } }
+```
+## IDを使用して店の情報取得 (/:id)
+### request
+```
+GET <BaseUrl>/shop/1
+```
+### response
+```json
+{ "shop":
+  { "shop_id": 1,
+    "name": "\u304a\u3044\u3057\u3044\u30b1\u30fc\u30ad \u30c7\u30fb\u30ea\u30fb\u30b7\u30e3\u30b9",
+    "address": "\u6771\u4eac\u90fd\u767e\u4ee3\u7530\u533a\u767e\u4ee3\u75301-1-1",
+    "latitude": 35.697372,
+    "longitude": 139.750131,
+    "review": null },
+  "meta":
+  { "status": 200 } }
 ```
