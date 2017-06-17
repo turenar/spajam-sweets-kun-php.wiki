@@ -2,7 +2,6 @@
 Table of Contents
 =================
 
-   * [Table of Contents](#table-of-contents)
    * [認証系](#認証系)
       * [ログイン (/login)](#ログイン-login)
          * [request](#request)
@@ -70,6 +69,7 @@ GET <BaseUrl>/shop/search?lat_min=35.697372&lat_max=35.697379&long_min=139.7100&
   [ { "shop_id": 1,
       "name": "\u304a\u3044\u3057\u3044\u30b1\u30fc\u30ad \u30c7\u30fb\u30ea\u30fb\u30b7\u30e3\u30b9",
       "address": "\u6771\u4eac\u90fd\u767e\u4ee3\u7530\u533a\u767e\u4ee3\u75301-1-1",
+      "like": 0,
       "latitude": 35.697372,
       "longitude": 139.750131,
       "review": null } ],
@@ -96,6 +96,7 @@ GET <BaseUrl>/shop/1
       "rating": 4,
       "review_text": "これはレビューです。これはレビューです。これはレビューです。これはレビューです。これはレビューです。",
       "sweet_type": 1,
+      "like": 0,
       "latitude": 35.697365,
       "longitude": 139.750128 } },
   "meta":
@@ -117,6 +118,7 @@ GET <BaseUrl>/review/search?lat_min=35.69735&lat_max=35.697379&long_min=139.7100
       "rating": 4,
       "review_text": "これはレビューです。これはレビューです。これはレビューです。これはレビューです。これはレビューです。",
       "sweet_type": 1,
+      "like": 0,
       "latitude": 35.697365,
       "longitude": 139.750128 } ],
   "meta":
@@ -143,6 +145,7 @@ Authorization: bearer TOKEN-STRING
     "rating": 1,
     "review_text": "hoge",
     "sweet_type": 1,
+    "like": 0,
     "latitude": 35.697372,
     "longitude": 139.750131 },
   "meta":
